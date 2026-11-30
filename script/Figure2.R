@@ -360,7 +360,7 @@ library(ref_genome, character.only = TRUE)
 for (i in 1:ncol(Bonsall_snatac_neuron_cosmic_fit_contribution)) {
   Bonsall_snatac_neuron_cosmic_fit_contribution[, i] <- Bonsall_snatac_neuron_cosmic_fit_contribution[, i] * 
     df_Bonsall_meta_SnATAC$neuron_mutational_burden[match(colnames(Bonsall_snatac_neuron_cosmic_fit_contribution)[i], df_Bonsall_meta_SnATAC$Sample_ID)] / 
-    sum(Bonsall_snatac_neuron_cosmic_fit_contribution$reconstructed[, i])
+    sum(Bonsall_snatac_neuron_cosmic_fit$reconstructed[, i])
 }
 
 #rearrange order of mutational signatures. so SBS5 comes out first
