@@ -47,6 +47,6 @@ structure.
 If you use or adapt the code in this repository for your research, 
 please cite our manuscript:
 
-> [Liu, L., van Dijk, C., Bonsall, S., Kazu, R. S., Zhang, S., Cooper-Knock, J., ... & Kenna, K. P. (2026). Altered age-dependent somatic mutational trajectories in ALS motor cortex neurons. bioRxiv, 2026-11.]
+> Liu, L., van Dijk, C., Bonsall, S., Kazu, R. S., Zhang, S., Cooper-Knock, J., ... & Kenna, K. P. (2026). Altered age-dependent somatic mutational trajectories in ALS motor cortex neurons. bioRxiv, 2026-11.
 
-DOI: [10.64898/2026.11.17.767052.]
+DOI: 10.64898/2026.11.17.767052.
