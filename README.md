@@ -33,7 +33,7 @@ publication [Muyas et al. 2023](https://www.nature.com/articles/s41587-023-01863
 #### 2. Reanalysis of PTA-Based Somatic Mutation Data
 
 To reproduce the reanalysis of PTA-based somatic mutation data from 
-ALS motor cortex neurons published by [Zhou et al. 2026], please download 
+ALS motor cortex neurons published by [Zhou et al. 2026](https://www.cell.com/cell/fulltext/S0092-8674%2826%2900700-2), please download 
 the relevant files from the following Zenodo repository:
 
 - [Zhou et al., – Zenodo Repository](https://zenodo.org/records/20174164)
@@ -47,6 +47,6 @@ structure.
 If you use or adapt the code in this repository for your research, 
 please cite our manuscript:
 
-> [Liu, L., van Dijk, C., Bonsall, S., Kazu, R. S., Zhang, S., Cooper-Knock, J., ... & Kenna, K. P. (2026). Altered age-dependent somatic mutational trajectories in ALS motor cortex neurons. bioRxiv, 2026-11.]
+> Liu, L., van Dijk, C., Bonsall, S., Kazu, R. S., Zhang, S., Cooper-Knock, J., ... & Kenna, K. P. (2026). Altered age-dependent somatic mutational trajectories in ALS motor cortex neurons. bioRxiv, 2026-11.
 
-DOI: [10.64898/2026.11.17.767052.]
+DOI: 10.64898/2026.11.17.767052.
