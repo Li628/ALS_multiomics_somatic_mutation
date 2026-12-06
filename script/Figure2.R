@@ -1,4 +1,14 @@
-######Figure2.R
+# ==============================================================================
+# Script: Figure2.R
+#
+# Description:
+# This script contains all the necessary R code to reproduce the panels
+# presented in Figure 2 of our manuscript.
+#
+# Usage:
+# Run this script after obtaining the required input data and installing
+# the necessary R packages.
+# ==============================================================================
 
 ##load libraries
 library(dplyr)

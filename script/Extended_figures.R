@@ -1,6 +1,14 @@
-
-###Extended data.R
-
+# ==============================================================================
+# Script: Extended_figures.R
+#
+# Description:
+# This script contains all the necessary R code to reproduce the panels
+# presented in Extended figures of our manuscript.
+#
+# Usage:
+# Run this script after obtaining the required input data and installing
+# the necessary R packages.
+# ==============================================================================
 ###Extended figure 1a
 library(readr)
 library(dplyr)
