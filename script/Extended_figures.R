@@ -33,14 +33,20 @@ group_order_snatac <- c("Bonsall Control", "Bonsall ALS", "Li Control", "Li ALS"
 SnATAC_metadata$group <- factor(SnATAC_metadata$group, 
                                 levels = group_order_snatac, ordered = T)
 
-##Need
-figure_S1a <- ggplot(SnATAC_metadata,
+
+
+Ext_figure1A <- ggplot(SnATAC_metadata,
        aes(x = Cohort, y = Neuron_DP_based, fill = Cohort)) +
   geom_boxplot(outlier.shape = NA, width = 0.55) +
   geom_jitter(width = 0.12, size = 2, alpha = 0.6) +
   stat_compare_means(
-    method = "wilcox.test",   # or "t.test"
-    label = "p.format"
+    aes(label = after_stat(
+      paste0("P = ", format(p, scientific = FALSE, digits = 2))
+    )),
+    method = "wilcox.test"
+  ) +
+  scale_y_continuous(
+    labels = scales::label_number()
   ) +
   theme_classic(base_size = 12) +
   labs(
@@ -51,10 +57,12 @@ figure_S1a <- ggplot(SnATAC_metadata,
   theme(
     axis.text = element_text(color = "black"),
     legend.position = "none",
-    panel.border = element_rect(color = "black", fill = NA, linewidth = 0.4)
+    panel.border = element_rect(
+      color = "black", fill = NA, linewidth = 0.4
+    )
   )
 
-figure_S1a
+Ext_figure1A
 
 ###Extended figure 1b
 
